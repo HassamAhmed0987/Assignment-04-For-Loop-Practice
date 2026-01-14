@@ -140,6 +140,7 @@ var isFound = false;
 for(var i = 0; i < arr.length; i++){
     if (arr[i] == 30){
         isFound = true;
+        break
     }
 }
 if(isFound){
@@ -158,10 +159,12 @@ var fail = 0;
 var pass = 0;
 
 for (var i = 0; i < marks.length; i++){
-    if(marks[i] > 50){
-        pass = pass + 1
-    } else {
-        fail = fail + 1
+    if(marks[i] < 100){
+        if(marks[i] > 50){
+            pass = pass + 1;
+        } else {
+            fail = fail + 1;
+        }
     }
 }
 console.log("Pass students" , pass);
